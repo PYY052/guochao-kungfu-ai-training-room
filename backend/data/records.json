@@ -1,0 +1,88 @@
+[
+  {
+    "id": "R-20260520-01",
+    "mode": "solo",
+    "exerciseId": "baduanjin",
+    "exerciseName": "八段锦",
+    "score": 91,
+    "calories": 38,
+    "duration": 12,
+    "comboMax": 7,
+    "perfectCount": 18,
+    "createdAt": "2026-05-20T08:12:00.000Z"
+  },
+  {
+    "id": "R-20260521-01",
+    "mode": "duel",
+    "exerciseId": "wuqinxi",
+    "exerciseName": "五禽戏",
+    "score": 86,
+    "calories": 44,
+    "duration": 10,
+    "comboMax": 5,
+    "perfectCount": 12,
+    "winner": "1P",
+    "createdAt": "2026-05-21T12:20:00.000Z"
+  },
+  {
+    "id": "R-20260522-01",
+    "mode": "solo",
+    "exerciseId": "taichi",
+    "exerciseName": "太极云手",
+    "score": 78,
+    "calories": 31,
+    "duration": 15,
+    "comboMax": 4,
+    "perfectCount": 9,
+    "createdAt": "2026-05-22T07:50:00.000Z"
+  },
+  {
+    "id": "R-20260524-01",
+    "mode": "solo",
+    "exerciseId": "yijinjing",
+    "exerciseName": "易筋经肩颈操",
+    "score": 95,
+    "calories": 24,
+    "duration": 8,
+    "comboMax": 9,
+    "perfectCount": 21,
+    "createdAt": "2026-05-24T19:35:00.000Z"
+  },
+  {
+    "id": "R-20260526-01",
+    "mode": "duel",
+    "exerciseId": "wuqinxi",
+    "exerciseName": "五禽戏",
+    "score": 89,
+    "calories": 42,
+    "duration": 10,
+    "comboMax": 6,
+    "perfectCount": 15,
+    "winner": "2P",
+    "createdAt": "2026-05-26T20:10:00.000Z"
+  },
+  {
+    "id": "R-20260527-07c0",
+    "mode": "solo",
+    "exerciseId": "baduanjin",
+    "exerciseName": "八段锦",
+    "score": 0,
+    "calories": 37,
+    "duration": 12.0,
+    "comboMax": 0,
+    "perfectCount": 0,
+    "createdAt": "2026-05-27T09:43:28.914313Z"
+  },
+  {
+    "id": "R-20260527-602a",
+    "mode": "solo",
+    "exerciseId": "yijinjing",
+    "exerciseName": "易筋经肩颈操",
+    "score": 0,
+    "calories": 25,
+    "duration": 8.0,
+    "comboMax": 0,
+    "perfectCount": 0,
+    "createdAt": "2026-05-27T10:02:52.019253Z"
+  }
+]

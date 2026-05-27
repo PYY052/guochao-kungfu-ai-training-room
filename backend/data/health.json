@@ -1,0 +1,22 @@
+{
+  "balanceSamples": [
+    { "date": "2026-05-20", "singleLegHold": 10, "swayFrequency": 2.7, "centerShift": 0.42 },
+    { "date": "2026-05-21", "singleLegHold": 12, "swayFrequency": 2.4, "centerShift": 0.38 },
+    { "date": "2026-05-22", "singleLegHold": 8, "swayFrequency": 3.1, "centerShift": 0.53 },
+    { "date": "2026-05-24", "singleLegHold": 16, "swayFrequency": 1.8, "centerShift": 0.29 },
+    { "date": "2026-05-26", "singleLegHold": 14, "swayFrequency": 2.0, "centerShift": 0.33 }
+  ],
+  "asymmetrySamples": [
+    { "date": "2026-05-20", "leftForce": 0.82, "rightForce": 0.75, "leftSquatDepth": 0.62, "rightSquatDepth": 0.58 },
+    { "date": "2026-05-21", "leftForce": 0.85, "rightForce": 0.70, "leftSquatDepth": 0.64, "rightSquatDepth": 0.50 },
+    { "date": "2026-05-22", "leftForce": 0.88, "rightForce": 0.67, "leftSquatDepth": 0.66, "rightSquatDepth": 0.43 },
+    { "date": "2026-05-24", "leftForce": 0.83, "rightForce": 0.72, "leftSquatDepth": 0.68, "rightSquatDepth": 0.54 },
+    { "date": "2026-05-26", "leftForce": 0.86, "rightForce": 0.69, "leftSquatDepth": 0.65, "rightSquatDepth": 0.47 }
+  ],
+  "radar": {
+    "shoulderROM": 82,
+    "lowerStability": 73,
+    "trunkFlexibility": 78,
+    "reactionAgility": 69
+  }
+}

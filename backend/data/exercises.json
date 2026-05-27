@@ -1,0 +1,58 @@
+[
+  {
+    "id": "baduanjin",
+    "name": "八段锦",
+    "subtitle": "双手托天，调理三焦",
+    "tagline": "全面舒展，适合零基础长者",
+    "difficulty": "入门",
+    "level": "入门",
+    "duration": 12,
+    "accent": "jade",
+    "focus": ["肩颈舒展", "躯干柔韧", "呼吸节律"],
+    "moves": ["双手托天理三焦", "左右开弓似射雕", "调理脾胃须单举", "五劳七伤往后瞧"],
+    "ink": "云气舒卷，丹田温养",
+    "description": "适合长者每日热身，动作平缓，气息舒展。"
+  },
+  {
+    "id": "taichi",
+    "name": "太极云手",
+    "subtitle": "重心流转，圆活松沉",
+    "tagline": "平衡与重心控制",
+    "difficulty": "进阶",
+    "level": "进阶",
+    "duration": 15,
+    "accent": "plum",
+    "focus": ["重心转移", "下肢稳定", "反应敏捷"],
+    "moves": ["起势", "野马分鬃", "白鹤亮翅", "云手"],
+    "ink": "松沉圆活，以意领形",
+    "description": "关注重心迁移与步态稳定，适合平衡训练。"
+  },
+  {
+    "id": "wuqinxi",
+    "name": "五禽戏",
+    "subtitle": "虎鹿熊猿鸟，形随气动",
+    "tagline": "年轻态减压与互动 PK",
+    "difficulty": "活力",
+    "level": "活力",
+    "duration": 10,
+    "accent": "amber",
+    "focus": ["大幅活动", "协调性", "情绪释放"],
+    "moves": ["虎举", "鹿抵", "熊晃", "猿提", "鸟伸"],
+    "ink": "形随五禽，气贯四肢",
+    "description": "节奏更活泼，适合多人同屏互动与 PK。"
+  },
+  {
+    "id": "yijinjing",
+    "name": "易筋经肩颈操",
+    "subtitle": "伏案舒筋，肩颈回春",
+    "tagline": "缓解久坐肩颈代偿",
+    "difficulty": "轻量",
+    "level": "轻量",
+    "duration": 8,
+    "accent": "rose",
+    "focus": ["腕肘放松", "肩颈拉伸", "久坐恢复"],
+    "moves": ["韦驮献杵", "摘星换斗", "倒拽九牛尾", "肩颈环绕"],
+    "ink": "筋骨舒展，伏案亦能修行",
+    "description": "办公室与居家友好，重点缓解肩颈代偿。"
+  }
+]
